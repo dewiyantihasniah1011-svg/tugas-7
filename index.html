@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Soal 1 - Hitung Saldo Akhir</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; }
+        div { margin-bottom: 15px; }
+        label { display: inline-block; width: 200px; }
+        input[type="text"], input[type="number"] { width: 200px; padding: 5px; }
+        .tombol { padding: 8px 15px; }
+    </style>
+</head>
+<body>
+    <h2>Form Penghitung Saldo Akhir</h2>
+    <form action="proses-bunga.php" method="post">
+        <div>
+            <label for="saldo">Saldo Awal (Rp):</label>
+            <input type="number" id="saldo" name="saldo_awal" required>
+        </div>
+        <div>
+            <label for="bunga">Besar Bunga Perbulan (%):</label>
+            <input type="text" id="bunga" name="bunga_bulanan" required>
+        </div>
+        <div>
+            <label for="bulan">Lama Bulan:</label>
+            <input type="number" id="bulan" name="lama_bulan" required>
+        </div>
+        <div>
+            <input type="submit" name="submit" value="Hitung" class="tombol">
+            <input type="reset" value="Reset" class="tombol">
+        </div>
+    </form>
+</body>
+</html>
